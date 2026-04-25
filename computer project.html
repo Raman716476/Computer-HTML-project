@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Car Hub </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --text:#111;
+  --accent:#e63946;
+}
+
+body {
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* HEADER */
+header {
+  text-align:center;
+  padding:25px;
+  font-size:34px;
+  font-weight:800;
+  letter-spacing:3px;
+}
+
+/* HERO */
+.hero {
+  height:380px;
+  background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600');
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  color:white;
+  text-align:center;
+}
+
+.hero h1 {
+  font-size:48px;
+  margin:0;
+}
+
+.hero p {
+  margin-top:10px;
+  font-weight:300;
+  letter-spacing:2px;
+}
+
+.section-title {
+  text-align:center;
+  margin:40px 0 10px;
+  font-size:24px;
+  font-weight:600;
+}
+
+/* GRID */
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+  padding:30px 60px;
+}
+
+/* CARD */
+.card {
+  background:var(--card);
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  transition:all 0.35s ease;
+}
+
+.card:hover {
+  transform:translateY(-12px) scale(1.02);
+  box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card-content {
+  padding:18px;
+}
+
+.card h3 {
+  margin:0;
+  font-size:18px;
+}
+
+.price {
+  color:#2ecc71;
+  font-weight:bold;
+  margin:8px 0;
+}
+
+.specs {
+  font-size:14px;
+  color:#555;
+}
+
+/* FOOTER */
+footer {
+  text-align:center;
+  padding:25px;
+  font-size:14px;
+  margin-top:20px;
+  background:#eee;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero h1{font-size:32px;}
+  .grid{padding:20px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>🚗 Luxury Car Hub</header>
+
+<div class="hero">
+  <h1>PREMIUM CAR COLLECTION</h1>
+  <p>Experience Luxury • Speed • Innovation</p>
+</div>
+
+<div class="section-title">Featured Cars</div>
+
+<div class="grid">
+
+<div class="card">
+<img src="C:\Users\Student\Downloads\Bugatti-Chiron.jpg">
+<div class="card-content">
+<h3>Bugatti Chiron</h3>
+<div class="price">$3,000,000</div>
+<div class="specs">420 km/h • 1479 HP</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=800">
+<div class="card-content">
+<h3>Ferrari SF90 Stradale</h3>
+<div class="price">$625,000</div>
+<div class="specs">340 km/h • Hybrid V8</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&w=800">
+<div class="card-content">
+<h3>Lamborghini Aventador SVJ</h3>
+<div class="price">$517,000</div>
+<div class="specs">350 km/h • V12</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=800">
+<div class="card-content">
+<h3>McLaren 720S</h3>
+<div class="price">$299,000</div>
+<div class="specs">341 km/h • Twin Turbo V8</div>
+</div>
+</div>
+
+<div class="card">
+<img src="C:\Users\Student\Downloads\_jl58227.jpg">
+<div class="card-content">
+<h3>Rolls-Royce Phantom</h3>
+<div class="price">$460,000</div>
+<div class="specs">Luxury V12 • 250 km/h</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=800">
+<div class="card-content">
+<h3>Tesla Model S Plaid</h3>
+<div class="price">$95,000</div>
+<div class="specs">Electric • 322 km/h</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800">
+<div class="card-content">
+<h3>Bentley Continental GT</h3>
+<div class="price">$250,000</div>
+<div class="specs">333 km/h • Luxury Coupe</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800">
+<div class="card-content">
+<h3>Koenigsegg Jesko</h3>
+<div class="price">$3,000,000</div>
+<div class="specs">480 km/h • Hypercar</div>
+</div>
+</div>
+
+
+</div>
+
+<footer>© 2026 Luxury Car Hub | Premium Static Showcase</footer>
+
+</body>
+</html>
+
